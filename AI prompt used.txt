@@ -1,0 +1,1 @@
+Identify and fix layout bugs, then refactor it into a reusable component (e.g., Card(title, price, features)).
